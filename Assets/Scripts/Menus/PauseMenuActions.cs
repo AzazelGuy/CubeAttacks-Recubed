@@ -14,12 +14,18 @@ public class PauseMenuActions : MonoBehaviour
     private bool isPaused = false;
     private bool playingAnimation;
 
+    private Controle controle;
+    void OnEnable() => controle.Menus.Enable();
+    void OnDisable() => controle.Menus.Disable();
+    void OnDestroy() => controle.Dispose();
+
     void Awake()
     {
         if (instance == null)
         {
             instance = this;
             DontDestroyOnLoad(gameObject); // Dica: passe o gameObject aqui para persistir a hierarquia
+            controle = new Controle();
         }
         else
         {
@@ -39,7 +45,7 @@ public class PauseMenuActions : MonoBehaviour
     void Update()
     {
         // FAILSAFE: Se estiver rodando a animação de pause OU se o jogo estiver mudando de cena, NÃO DEIXA PAUSAR!
-        if (Input.GetKeyDown(KeyCode.Escape) && PodePausar())
+        if (controle.Menus.Pause.WasPerformedThisFrame() && PodePausar())
         {
             TogglePause();
         }

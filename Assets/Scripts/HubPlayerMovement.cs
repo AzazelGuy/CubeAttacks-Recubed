@@ -11,6 +11,12 @@ public class HubPlayerMovement : MonoBehaviour
     private Camera mainCamera;
     private Vector3 moveInput;
 
+    private Controle controle;
+    void Awake() => controle = new Controle();
+    void OnEnable() => controle.Gameplay.Enable();
+    void OnDisable() => controle.Gameplay.Disable();
+    void OnDestroy() => controle.Dispose();
+
     void Start()
     {
         mainCamera = Camera.main;
@@ -24,8 +30,8 @@ public class HubPlayerMovement : MonoBehaviour
     void Update()
     {
         // 1. Captura os eixos de entrada
-        float x = Input.GetAxisRaw("Horizontal");
-        float z = Input.GetAxisRaw("Vertical");
+        float x = controle.WorldHub.Movement.ReadValue<Vector2>().x;
+        float z = controle.WorldHub.Movement.ReadValue<Vector2>().y;
 
         // 2. Calcula a direção baseada no espaço da CÂMERA (evita inversão ortográfica)
         Vector3 camForward = mainCamera.transform.forward;
