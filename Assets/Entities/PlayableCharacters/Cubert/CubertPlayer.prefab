@@ -269,7 +269,6 @@ MonoBehaviour:
   airAccel: 60
   airDecel: 30
   airSkid: 90
-  runKey: 304
   runSpeedMultiplier: 2.5
   keepRunInAir: 1
   iceTag: Ice
@@ -398,7 +397,7 @@ CapsuleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.698097}
-  m_Size: {x: 1.2271245, y: 1.397635}
+  m_Size: {x: 1.5, y: 1.397635}
   m_Direction: 0
 --- !u!114 &70998617743984469
 MonoBehaviour:

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92f77343a7933f546a9b86c63c50cf07, type: 3}
+  m_Name: Up_Sapatos_Grudentos
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeSystemDataSO
+  id: Up_001
+  upgradeName: Sapatos Grudentos
+  description: "\"Oque que tem aqui dentro cara? \xC9 gelado e estranho.\"\nPermite
+    o jogador grudar nas paredes ao fazer walljump"
+  icon: {fileID: 0}
+  type: 0
+  isCharacterExclusive: 0
+  allowedCharacterIDs: 
+  blacklistedCharacterIDs: 
+  bonusSpeed: 0
+  speedMultiplier: 1
+  bonusHealth: 0
+  bonusShield: 0
+  desacelerationMultipliyer: 1.05
+  extraJumps: 0
+  enableWallStick: 1
+  enableWallClimb: 0
+  replaceWallJumpWithClimb: 0
+  componentPrefab: {fileID: 0}
